@@ -35,9 +35,9 @@ export function initAnimations(root: HTMLElement) {
     // 3. Scroll poses the 3D scene. Each section lists the pose it wants; the scene eases through them.
     //    Computed from section positions every frame, so two poses can never fight each other.
     type Pose = Partial<Record<'x' | 'y' | 'ym' | 'rx' | 'ry' | 'rz' | 's' | 'bites' | 'helix' | 'rain' | 'bvis', number>>
-    const base: Record<string, number> = { x: 0, y: 0, ym: -0.3, rx: 0, ry: 0, rz: 0, s: 1, bites: 0, helix: 0, rain: 0, bvis: 0.7 }
+    const base: Record<string, number> = { x: 0, y: -0.72, ym: 0.76, rx: 0, ry: 0, rz: 0, s: 0.8, bites: 0, helix: 0, rain: 0, bvis: 0.7 }
     const POSES: [string, Pose][] = [
-      ['#story',       { x: 1, ry: 0.6, rz: -0.35, bites: 0.2 }],
+      ['#story',       { x: 1, y: 0, ym: -0.3, s: 1, ry: 0.6, rz: -0.35, bites: 0.2 }],
       ['#showcase',    { x: 0, ry: 0, rz: 0, s: 1.3, bites: 0.5 }],
       ['#ingredients', { y: 0.7, s: 0.55, bites: 1, helix: 1, bvis: 1 }],
       ['#why',         { y: 0, s: 0.001, helix: 0, bvis: 0 }],
